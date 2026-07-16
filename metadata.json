@@ -1,0 +1,8 @@
+{
+  "name": "Simulador Robson Matheus",
+  "description": "Funil premium e animado para simulação de propostas de consórcio e captação de leads de alta conversão para o consultor Robson Matheus (@Robson.zip).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
